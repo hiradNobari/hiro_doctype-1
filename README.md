@@ -1,0 +1,1 @@
+# hiro_doctype-1
